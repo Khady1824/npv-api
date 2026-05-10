@@ -60,6 +60,8 @@ narwhals==2.20.0
 networkx==3.4.2
 numba==0.65.0
 numpy==2.2.6
+numpy==1.26.4
+scipy==1.11.4
 openai-whisper==20250625
 packaging==26.0
 pandas==2.3.3
